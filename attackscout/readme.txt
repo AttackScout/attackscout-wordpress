@@ -4,7 +4,7 @@ Tags: security, ssl, dmarc, headers, dashboard
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -80,11 +80,11 @@ The key is stored in the options of your site and never shown again in full. It 
 
 == Changelog ==
 
-= 0.1.0 =
+= 1.0.0 =
 * First version: dashboard widget, settings page, audit on demand, "Create a free key" link, links to the fixes and to monitoring, translations in French, Spanish, German, Italian and Portuguese.
 * Before the opening of the service (November 30, 2026), an unreachable API gives a clear message instead of an error.
 
 == Upgrade Notice ==
 
-= 0.1.0 =
+= 1.0.0 =
 First version.

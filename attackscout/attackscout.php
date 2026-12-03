@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       AttackScout
  * Description:       Shows the AttackScout security grade of your site (A to F), its upcoming deadlines and your PHP and WordPress versions on the dashboard. The audit only runs when an administrator clicks.
- * Version:           0.1.0
+ * Version:           1.0.0
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            AttackScout
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // @codeCoverageIgnore
 }
 
-define( 'ATTACKSCOUT_VERSION', '0.1.0' );
+define( 'ATTACKSCOUT_VERSION', '1.0.0' );
 
 // Addresses of the AttackScout service. A test or staging site can point
 // elsewhere by defining these constants in wp-config.php.

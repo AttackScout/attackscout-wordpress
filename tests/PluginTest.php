@@ -11,7 +11,7 @@ final class PluginTest extends TestCase
 {
     public function testMainFileDefinesTheAddresses(): void
     {
-        self::assertSame('0.1.0', ATTACKSCOUT_VERSION);
+        self::assertSame('1.0.0', ATTACKSCOUT_VERSION);
         self::assertSame('https://attackscout.com', ATTACKSCOUT_API_URL);
         self::assertSame('https://attackscout.com', ATTACKSCOUT_SITE_URL);
     }

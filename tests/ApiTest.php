@@ -24,7 +24,7 @@ final class ApiTest extends TestCase
         self::assertSame('application/json', $req['args']['headers']['Content-Type']);
         self::assertSame(0, $req['args']['redirection']);
         self::assertSame(75, $req['args']['timeout']);
-        self::assertSame('AttackScout-WordPress/0.1.0', $req['args']['user-agent']);
+        self::assertSame('AttackScout-WordPress/1.0.0', $req['args']['user-agent']);
     }
 
     public function testNetworkError(): void
