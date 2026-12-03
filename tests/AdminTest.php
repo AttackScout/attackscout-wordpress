@@ -90,7 +90,7 @@ final class AdminTest extends TestCase
         $this->admin->enqueue_assets('settings_page_attackscout');
         $calls = WP_Fake::calls('wp_enqueue_style');
         self::assertCount(2, $calls);
-        self::assertSame(['wp_enqueue_style', 'attackscout-admin', 'https://www.boulangerie-martin.fr/wp-content/plugins/attackscout/assets/admin.css', [], '0.1.0'], $calls[0]);
+        self::assertSame(['wp_enqueue_style', 'attackscout-admin', 'https://www.boulangerie-martin.fr/wp-content/plugins/attackscout/assets/admin.css', [], '1.0.0'], $calls[0]);
     }
 
     public function testSettingsLink(): void

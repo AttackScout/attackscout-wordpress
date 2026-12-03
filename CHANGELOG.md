@@ -9,8 +9,14 @@ Every release has its own section: the CI refuses a version tag without one
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-07
+
 ### Added
 
-- Initial code of the AttackScout WordPress plugin (version 0.1.0 in the plugin header): dashboard widget with the security grade, upcoming deadlines and PHP and WordPress versions; the audit only runs when an administrator clicks. Tests, PHPStan and PHPCS configuration.
+- First stable release of the AttackScout WordPress plugin: dashboard widget with the security grade of the site (A to F), the number of points to fix and the three main ones, the upcoming deadlines (domain name, certificate, end of support of a software) and the PHP and WordPress versions.
+- Settings page (Settings > AttackScout) to store the free API key, a "Run the audit" button, and a "Create a free key" link. The audit only runs when an administrator clicks; nothing is sent at installation, activation or page display, and the plugin has no scheduled task.
+- Translations in French, Spanish, German, Italian and Portuguese.
+- Tests, PHPStan and PHPCS configuration.
 
-[Unreleased]: https://github.com/AttackScout/attackscout-wordpress/commits/main
+[Unreleased]: https://github.com/AttackScout/attackscout-wordpress/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/AttackScout/attackscout-wordpress/releases/tag/v1.0.0
