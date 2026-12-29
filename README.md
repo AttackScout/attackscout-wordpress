@@ -1,5 +1,9 @@
 # AttackScout for WordPress
 
+[![Domain grade by AttackScout](https://attackscout.com/api/v1/grade/attackscout.com.svg)](https://attackscout.com/d/attackscout.com?src=badge&utm_source=github-readme&utm_medium=readme&utm_campaign=attackscout-wordpress)
+
+**See also:** [Pathly](https://pathlyhq.com/?utm_source=github-readme&utm_medium=readme&utm_campaign=attackscout-wordpress), checkout and user-journey monitoring for online shops.
+
 Brings the AttackScout security grade of your site into the WordPress dashboard: grade A to F, the points to fix, upcoming deadlines (domain, certificates, end of support) and PHP/WordPress versions.
 
 Part of [AttackScout](https://attackscout.com/en?utm_source=github&utm_medium=repo&utm_campaign=attackscout-wordpress): what an attacker can see of your site from the Internet, explained simply, with the fix.
