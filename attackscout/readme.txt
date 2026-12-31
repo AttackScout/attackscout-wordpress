@@ -12,7 +12,7 @@ See what attackers can see of your site from the Internet: security grade from A
 
 == Description ==
 
-AttackScout audits what anyone can see of a site from the Internet: email authentication (SPF, DKIM, DMARC), DNS, TLS certificate, HTTP security headers, exposed files and software versions. It grades the result from A to F and explains how to fix each point.
+AttackScout audits what anyone can see of a site from the Internet: email authentication (SPF, DKIM, DMARC), DNS, TLS certificate, HTTP security headers and software versions. It grades the result from A to F and explains how to fix each point.
 
 This plugin brings that grade into your WordPress administration:
 
